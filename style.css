@@ -220,6 +220,25 @@ main,
 .text-muted { color: var(--muted); }
 .divider { height: 1px; background: var(--border); border: 0; margin: 0; }
 
+.initiative-banner {
+  padding: clamp(24px, 4vw, 48px);
+  border-radius: var(--radius-lg);
+  color: #e5eee6;
+  background: linear-gradient(90deg, #0c241e 32%, rgba(12, 36, 30, .93) 50%, rgba(12, 36, 30, .08) 80%),
+              #0c241e url("images/bootstrap-science-terrain.png") right center / auto 100% no-repeat;
+}
+.initiative-banner h2 { margin: 0; color: #f7faf4; font-size: clamp(1.85rem, 3.7vw, 3rem); line-height: 1.12; }
+.initiative-banner h2 span { display: block; font-style: italic; font-weight: 400; }
+.initiative-banner p { max-width: 50ch; margin: 14px 0 20px; }
+.initiative-banner .link-row { align-items: center; gap: 12px 20px; }
+.initiative-banner__button { color: #123227; background: #d7ecc6; }
+.initiative-banner__button:hover { color: #123227; background: #ecf5df; }
+.initiative-banner__link, .initiative-banner__link:hover { color: #f2f7ed; text-decoration: underline; text-underline-offset: 3px; }
+.initiative-banner a:focus-visible { outline-color: #e6f8c7; }
+@media (max-width: 640px) {
+  .initiative-banner { background-image: linear-gradient(90deg, #0c241e, rgba(12, 36, 30, .84)), url("images/bootstrap-science-terrain.png"); }
+}
+
 /* -----------------------------------------------------------
    Page header band (interior pages)
    ----------------------------------------------------------- */
