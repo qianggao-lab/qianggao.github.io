@@ -734,6 +734,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: block; }
 .collection__authors { display: block; margin-top: 3px; color: var(--ink-soft); font-size: 0.95rem; }
 .collection__authors .me { color: var(--accent); font-weight: 600; }
 .collection__venue { display: block; margin-top: 2px; color: var(--muted); font-size: 0.9rem; }
+.collection-group { margin-top: clamp(48px, 7vw, 72px); padding-top: clamp(36px, 5vw, 52px); border-top: 1px solid var(--border); }
 
 /* -----------------------------------------------------------
    CV page
